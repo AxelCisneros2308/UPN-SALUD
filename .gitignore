@@ -1,0 +1,38 @@
+# Android Studio e IntelliJ
+*.iml
+**/.idea/
+**/.gradle/
+**/.kotlin/
+
+# Compilaciones de Android y Gradle
+**/build/
+**/captures/
+**/.externalNativeBuild/
+**/.cxx/
+
+# Configuración local
+**/local.properties
+
+# Credenciales y archivos sensibles
+**/secrets.properties
+**/keystore.properties
+.env
+*.env
+*.jks
+*.keystore
+
+# Lambda Python
+**/__pycache__/
+*.pyc
+*.pyo
+*.pyd
+**/.venv/
+**/venv/
+
+# Lambda Node.js, por si luego lo utilizan
+**/node_modules/
+npm-debug.log*
+
+# Sistema operativo
+.DS_Store
+Thumbs.db

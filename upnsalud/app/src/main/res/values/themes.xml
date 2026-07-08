@@ -1,0 +1,9 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+
+    <color name="amarillo_climax">#F7B500</color>
+
+    <style name="Theme.Upnsalud" parent="android:Theme.Material.Light.NoActionBar">
+        <item name="android:windowBackground">@color/amarillo_climax</item>
+    </style>
+</resources>
